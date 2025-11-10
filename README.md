@@ -32,8 +32,8 @@ Quando não estou estudando ou programando, gosto de:
 ### 💫 Estatísticas do GitHub
 
 <p align="center">
- <img src="https://github-readme-stats.vercel.app/api?username=brunapietra&show_icons=true&theme=tokyonight" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunapietra&layout=compact&theme=tokyonight" height="160"/>
+ <img src="https://github-readme-stats.vercel.app/api?username=BrunaPietra&show_icons=true&theme=tokyonight" height="160"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunaPietra&layout=compact&theme=tokyonight" height="160"/>
 </p>
 
 ---
