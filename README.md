@@ -53,7 +53,7 @@ Quando não estou estudando ou programando, gosto de:
 ---
 
 <p align="center">
-<img src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" width="200"/>
+<img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="200"/>
 </p>
 
 <p align="center">
